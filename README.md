@@ -38,8 +38,8 @@ well for podcasts, voice notes, mixtapes, or trimming any audio file.
 ## Install
 
 ```bash
-git clone https://github.com/arman087/songstitch.git
-cd songstitch
+git clone https://github.com/arman087/python-song-editor.git
+cd python-song-editor
 python -m venv .venv
 # Windows:
 .venv\Scripts\activate
