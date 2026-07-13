@@ -4,10 +4,6 @@ A small desktop app for cleaning up and re-arranging songs. Open a track, mark
 the spots you want to cut, delete or reorder the pieces, brush on a few effects,
 and export the parts you kept — stitched back together into one file.
 
-I built it to restore old **Kurdish wedding recordings**: long takes with dead
-air, mains hum, tape hiss, and sections that just need to go. It works just as
-well for podcasts, voice notes, mixtapes, or trimming any audio file.
-
 ## What it can do
 
 - **Waveform + playhead.** A clean loudness curve so you can see exactly where
